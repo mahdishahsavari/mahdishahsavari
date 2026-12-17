@@ -6,6 +6,7 @@ Applying for funded **PhD positions in Machine Learning & NLP** in Europe.
 [![Website](https://img.shields.io/badge/Website-mahdishahsavari.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://mahdishahsavari.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=4eQ_SuMAAAAJ&hl=en)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-mahdishahsavari-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/mahdishahsavari)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-m--shahsavari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-shahsavari/)
 [![Email](https://img.shields.io/badge/Email-m.shahsavari%40khu.ac.ir-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:m.shahsavari@khu.ac.ir)
 
 ---
